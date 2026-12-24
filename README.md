@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sofia2027/pyhydrosheds/main/docs/media/logo.png" width="104" alt="">
+<img src="https://raw.githubusercontent.com/sofia2027/pyhydrosheds/main/docs/media/logo.png" width="120" alt="">
 
 # pyhydrosheds
 
