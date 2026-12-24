@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added a logo, the author and links to the GitHub repository. No code changes.
+
 ## 0.1.0
 
 First release.

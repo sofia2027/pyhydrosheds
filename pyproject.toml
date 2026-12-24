@@ -10,6 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
+authors = [{ name = "Sofia Lazar" }]
 keywords = ["hydrology", "HydroSHEDS", "HydroBASINS", "HydroRIVERS", "GIS"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -30,6 +31,12 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/sofia2027/pyhydrosheds"
+Source = "https://github.com/sofia2027/pyhydrosheds"
+Documentation = "https://github.com/sofia2027/pyhydrosheds#readme"
+Issues = "https://github.com/sofia2027/pyhydrosheds/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pyhydrosheds"]

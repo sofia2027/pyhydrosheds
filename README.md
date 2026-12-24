@@ -1,7 +1,21 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sofia2027/pyhydrosheds/main/docs/media/logo.png" width="104" alt="">
+
 # pyhydrosheds
 
-Load [HydroBASINS](https://www.hydrosheds.org/products/hydrobasins) and
-[HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers) into Python with one call.
+**HydroBASINS and HydroRIVERS in Python, with one call.**
+
+[![PyPI](https://img.shields.io/pypi/v/pyhydrosheds?style=flat-square&label=PyPI&color=1E6FA8)](https://pypi.org/project/pyhydrosheds/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-1E6FA8?style=flat-square)](https://www.python.org/)
+[![Licence MIT](https://img.shields.io/badge/licence-MIT-1E6FA8?style=flat-square)](https://github.com/sofia2027/pyhydrosheds/blob/main/LICENSE)
+[![HydroSHEDS v1](https://img.shields.io/badge/HydroSHEDS-v1-E35E30?style=flat-square)](https://www.hydrosheds.org/)
+
+</div>
+
+Pick a region and a basin level, and load
+[HydroBASINS](https://www.hydrosheds.org/products/hydrobasins) sub-basins or
+[HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers) river reaches for it.
 
 ```python
 import pyhydrosheds as hs
