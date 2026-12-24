@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - Added a logo, the author and links to the GitHub repository. No code changes.
 
