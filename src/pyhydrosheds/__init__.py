@@ -7,7 +7,7 @@ from .api import basins, citation, rivers
 from .cache import DownloadError, cache_dir, set_cache_dir
 from .catalog import REGIONS
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 __all__ = [
     "REGIONS",
     "DownloadError",

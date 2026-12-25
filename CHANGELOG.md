@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.2
 
 - Added a Google Colab notebook: maps and data for any place, with nothing to install.
+  No code changes.
 
 ## 0.1.1
 
