@@ -10,12 +10,18 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-1E6FA8?style=flat-square)](https://www.python.org/)
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-1E6FA8?style=flat-square)](https://github.com/sofia2027/pyhydrosheds/blob/main/LICENSE)
 [![HydroSHEDS v1](https://img.shields.io/badge/HydroSHEDS-v1-E35E30?style=flat-square)](https://www.hydrosheds.org/)
+[![Open in Colab](https://img.shields.io/badge/Open%20in-Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/sofia2027/pyhydrosheds/blob/main/notebooks/pyhydrosheds.ipynb)
 
 </div>
 
 Pick a region and a basin level, and load
 [HydroBASINS](https://www.hydrosheds.org/products/hydrobasins) sub-basins or
 [HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers) river reaches for it.
+
+**Never used Python? [Open the notebook in Google Colab](https://colab.research.google.com/github/sofia2027/pyhydrosheds/blob/main/notebooks/pyhydrosheds.ipynb)** and click ▶ on
+each box, from top to bottom. You get a map of South Africa's river basins and rivers, then
+one of any place you choose, and you can save that data as GeoJSON, Shapefile or GeoPackage.
+A Google account is all you need.
 
 ```python
 import pyhydrosheds as hs
